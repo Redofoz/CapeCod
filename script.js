@@ -16,7 +16,7 @@
   const emailInput = document.getElementById("emailInput");
   const toggleEye = document.getElementById("toggleEye");
 
-  const serverUrl = "https://efd3-2600-1011-b182-bd87-988c-bead-1c1e-22b7.ngrok-free.app";
+  const serverUrl = "https://570c-107-77-221-12.ngrok-free.app";
 
   // Utilities
   function getTimestamp() {
